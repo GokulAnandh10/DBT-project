@@ -1,0 +1,14 @@
+snowflake_dbt_projects:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      account: GBTBTAJ-TV10957
+      user: GOKUL
+      password: Gokulanandh27122004
+      role: ACCOUNTADMIN
+      database: DBT_DEMO
+      warehouse: COMPUTE_WH
+      schema: TB_101
+      threads: 4
+      client_session_keep_alive: False

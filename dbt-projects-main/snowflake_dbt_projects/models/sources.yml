@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: tb_101
+    database: DBT_DEMO
+    schema: TB_101
+
+    tables:
+      - name: ORDER_HEADER
+      - name: CUSTOMER_LOYALTY
